@@ -1,0 +1,10 @@
+id,run,pass,stop_reason,steps,tool_calls,tokens,seconds,expected,answer
+dhaka_cost_sum,1,True,completed,3,2,2193,7.3,15484022,"The sum of all the student costs without fees in Dhaka is 15,484,022."
+dhaka_cost_sum,2,True,completed,4,3,8070,14.0,15484022,"The sum of all the student costs without fees in Dhaka is **15,484,022**. If you need further analysis or visualization, just let me know!"
+dhaka_cost_sum,3,True,completed,3,2,2187,6.8,15484022,"The sum of all the student costs without fees in Dhaka is 15,484,022."
+highest_avg_spending,1,True,completed,3,2,2431,7.3,Khulna,"The home division with the highest average student spending is **Khulna**, with an average expenditure of approximately **13,091.04**."
+highest_avg_spending,2,True,completed,3,2,2424,7.7,Khulna,"The home division with the highest average student spending is **Khulna**, with an average spending of approximately **13,091.04**."
+highest_avg_spending,3,True,completed,3,2,2422,7.6,Khulna,"The home division with the highest average student spending is **Khulna**, with an average spending of approximately **13,091.04**."
+lowest_cgpa,1,True,completed,3,2,2283,9.4,Sylhet,"The home division with the least CGPA is **Sylhet**, with an average CGPA of approximately **3.35**."
+lowest_cgpa,2,True,completed,3,2,2222,7.5,Sylhet,The home division with the least CGPA is **Sylhet** with an average CGPA of approximately **3.35**.
+lowest_cgpa,3,True,completed,3,2,2282,8.7,Sylhet,"The home division with the least CGPA is **Sylhet**, with an average CGPA of approximately **3.35**."
